@@ -71,7 +71,7 @@ export default function HeroSection() {
           <div className="relative w-48 h-48 md:w-56 md:h-56 rounded-full overflow-hidden border-2 border-matrix/40 group-hover:border-matrix/70 transition-all duration-500 shadow-xl shadow-matrix/10">
             {/* Foto profil: letakkan foto di folder public/ misal /foto lab.jpg atau /profile.jpg */}
             <img
-              src="https://api.dicebear.com/9.x/bottts-neutral/svg?seed=networkTechnician&backgroundColor=0c1017"
+              src="profile.png"
               alt="Junior Network Technician"
               className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
               onLoad={() => setImageLoaded(true)}
@@ -120,8 +120,8 @@ export default function HeroSection() {
 
           {/* Bio from previous portfolio */}
           <p className="text-sm md:text-base text-slate-400 mb-6 leading-relaxed max-w-2xl mx-auto lg:mx-0">
-            A Vocational High School graduate specializing in <span className="text-slate-200 font-semibold">Computer and Network Engineering (TKJ)</span>, 
-            with practical experience in local area network (LAN) installation, computer hardware assembly & maintenance, 
+            A Vocational High School graduate specializing in <span className="text-slate-200 font-semibold">Computer and Network Engineering (TKJ)</span>,
+            with practical experience in local area network (LAN) installation, computer hardware assembly & maintenance,
             CCTV deployment, as well as basic Linux server and cloud hosting management.
           </p>
 
