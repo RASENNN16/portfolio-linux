@@ -1,16 +1,31 @@
-# React + Vite
+# 🐧 Linux-Themed Developer Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Website portofolio pribadi dengan tampilan interaktif bergaya sistem operasi **Linux**, dibangun menggunakan **React** dan **Vite**.
 
-Currently, two official plugins are available:
+🔗 **Live Demo:** [portfolio-linux-eta.vercel.app](https://portfolio-linux-eta.vercel.app)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## ✨ Fitur Utama
+* **Linux Desktop Experience:** Antarmuka unik terinspirasi dari lingkungan desktop/terminal Linux.
+* **Performa Cepat:** Dibangun dengan Vite untuk *loading* yang ringan dan responsif.
+* **Profil & Showcase Project:** Menampilkan profil pribadi, keahlian, serta daftar proyek yang pernah dikerjakan.
+* **Responsive Design:** Nyaman diakses melalui desktop maupun perangkat mobile.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the Oxlint configuration
+## 🛠️ Tech Stack
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+---
+
+## 🚀 Menjalankan Secara Lokal
+
+1. **Clone repository ini:**
+   ```bash
+   git clone [https://github.com/RASENNN16/porto.git](https://github.com/RASENNN16/porto.git)
+   cd porto
